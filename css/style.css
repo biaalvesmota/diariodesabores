@@ -1,0 +1,299 @@
+/* Importação das fontes do Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&family=Roboto:wght@400;500&display=swap');
+
+/* Estilos Gerais do Body e Tipografia */
+body {
+  font-family: 'Roboto', sans-serif;
+  color: #333333;
+  line-height: 1.6;
+  background-color: #f7f3e9; /* Um off-white suave */
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.navbar-brand span {
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Paleta de Cores Atualizada */
+.bg-principal {
+  background-color: #0b1c3c !important; /* Azul escuro quase preto */
+}
+.bg-receitas {
+  background-color: #0d3b66 !important; /* Azul escuro */
+}
+.bg-destaque {
+  background-color: #94813e !important; /* Dourado suave */
+}
+.text-principal {
+  color: #0b1c3c !important;
+}
+.text-receitas {
+  color: #0d3b66 !important;
+}
+.text-destaque {
+  color: #9b8536 !important;
+}
+
+/* Navbar */
+.navbar {
+  min-height: 60px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  background-color: #0b1c3c !important; /* Mantém o fundo da navbar sempre azul escuro */
+}
+
+.navbar-brand img {
+  height: 40px;
+  margin-right: 12px;
+}
+.navbar-brand span {
+  color: #f7f3e9 !important; /* Cor do texto no navbar */
+  font-weight: 700;
+}
+.navbar-nav .nav-link {
+  color: #f7f3e9 !important;
+  font-weight: 500;
+  padding: 0.5rem 1.2rem;
+  transition: color 0.3s ease;
+  position: relative; /* Necessário para posicionar a linha */
+  overflow: hidden;
+}
+
+/* --- Correção do Hover --- */
+/* Remove o fundo amarelo do hover do item da lista */
+.navbar-nav .nav-item:hover {
+  background-color: transparent;
+  border-radius: 0;
+}
+
+/* Mude a cor do texto no hover e ative a animação da linha */
+.navbar-nav .nav-link:hover {
+  color: #fdd835 !important;
+}
+
+.navbar-nav .nav-link::after {
+  content: '';
+  display: block;
+  position: absolute;
+  bottom: 0.5rem;
+  left: 50%;
+  width: 0;
+  height: 2px;
+  background: #fdd835; /* Cor da linha dourada */
+  transition: width 0.3s ease, left 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover::after {
+  width: 80%;
+  left: 10%;
+}
+/* --- Fim da Correção --- */
+
+.navbar-toggler {
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+/* Seções Gerais */
+section {
+  padding: 60px 0;
+}
+.section-heading {
+  font-size: 2.8rem;
+  font-weight: 700;
+  margin-bottom: 3rem;
+  color: #0b1c3c;
+  position: relative;
+}
+.section-heading:after {
+  content: '';
+  display: block;
+  width: 70px;
+  height: 3px;
+  background: #f4d35e;
+  margin: 10px auto 0;
+}
+.lead {
+  font-size: 1.2rem;
+  font-style: italic;
+  color: #666;
+}
+
+/* Cards de Receitas */
+.card {
+  border: 1px solid #e0e0e0;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+.card-img-top {
+  height: 250px;
+  object-fit: cover;
+  border-bottom: 1px solid #e0e0e0;
+}
+.card-body {
+  padding: 1.8rem;
+}
+.card-title {
+  color: #0b1c3c;
+  font-weight: 700;
+  font-size: 1.4rem;
+}
+.card-text {
+  color: #555;
+}
+.btn-receita {
+  font-weight: 500;
+  border-radius: 50px;
+  padding: 10px 25px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+.btn-receita:hover {
+  transform: translateY(-2px);
+}
+.bg-destaque.btn-receita {
+  color: #333 !important; /* Cor do texto para o botão dourado */
+}
+
+/* Rodapé */
+footer {
+  padding-top: 50px;
+  padding-bottom: 50px;
+  background-color: #0b1c3c !important;
+  color: #f7f3e9;
+}
+footer h5 {
+  color: #f4d35e; /* Dourado para os títulos do footer */
+}
+footer p,
+footer a {
+  color: rgba(255, 255, 255, 0.8);
+}
+footer a:hover {
+  color: #f4d35e !important;
+  text-decoration: underline;
+}
+.list-unstyled li {
+  margin-bottom: 5px;
+}
+hr.bg-white {
+  background-color: rgba(255, 255, 255, 0.2) !important;
+}
+
+/* Outros Componentes */
+.cookie-popup {
+    background-color: rgba(11, 28, 60, 0.95);
+    padding: 15px; /* Adiciona um espaçamento interno para melhorar a visualização */
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000; /* Garante que o elemento fique acima de outros */
+    color: #e0e0e0;
+}
+.cookie-popup .btn-primary {
+  background-color: #f4d35e;
+  border-color: #f4d35e;
+  color: #7c1b1b;
+  font-weight: 700;
+}
+.form-control {
+  border-radius: 10px;
+  border: 1px solid #ffffff;
+  padding: 12px;
+}
+.btn-contato {
+  background-color: #0d3b66;
+  color: #311c7c;
+  font-weight: 700;
+  border-radius: 50px;
+  padding: 12px 30px;
+  transition: background-color 0.3s ease;
+}
+.btn-contato:hover {
+  background-color: #092c4b;
+}
+
+/* Aviso de Cookies */
+.cookie-banner {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 1.5rem 0;
+  z-index: 1050;
+  display: flex;
+}
+
+/* Estilo para a seção com imagem de fundo */
+.bg-image {
+  background-image: url('../img/contact-bg.jpg');
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  padding: 100px 0;
+  color: #fff;
+}
+
+/* Camada semi-transparente para melhor legibilidade */
+.bg-image::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  z-index: 1;
+}
+
+/* Garante que o conteúdo fique acima da camada escura */
+.bg-image .container {
+  position: relative;
+  z-index: 2;
+}
+
+/* Estilos para os títulos e parágrafos */
+.bg-image h2.section-heading,
+.bg-image p {
+  color: #fff;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.8);
+}
+
+/* Ajusta as labels dos formulários */
+.bg-image .form-group label {
+  color: #fff;
+  font-weight: bold;
+}
+
+/* Deixa os links visíveis */
+.bg-image a {
+  color: #f1c40f;
+  text-decoration: underline;
+}
+
+/* Estilo para o botão de envio */
+.bg-image .btn-principal {
+  background-color: #f1c40f;
+  border-color: #f1c40f;
+  color: #333;
+  font-weight: bold;
+}
+
+.bg-image .btn-principal:hover {
+  background-color: #e6b800;
+  border-color: #e6b800;
+}
+
+.rounded-circle {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+}
